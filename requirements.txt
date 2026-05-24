@@ -1,0 +1,16 @@
+flask
+pyngrok
+rasterio
+folium
+leafmap
+segment-geospatial
+geopy
+langchain
+langchain-groq
+langchain-community
+sentence-transformers
+chromadb
+google-colab
+torch
+Pillow
+geopandas
